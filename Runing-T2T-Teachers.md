@@ -4,7 +4,7 @@ CUNI has trained models with Tensor-to-Tensor. This page describes how to run th
    ```
    virtualenv ~/venv/t2t -p python3.5
    . ~/venv/t2t/bin/activate
-   pip install tensor2tensor==1.15.5 tensorflow-gpu==1.15.3 --use-feature=2020-resolver
+   pip install tensor2tensor==1.15.5 tensorflow-gpu==1.15.3 tf-datasets==3.1.0 --use-feature=2020-resolver
    ```   
    Do NOT install the cpu-version of tensorflow! In that case tensorflow will run on CPU even if you specify a GPU.
 2. Split the data you want to translate into chunks of about 10K sentences. I found Tensor2Tensor very slow, and it won't start writing output until it's finished translating everything. My first batch (1M sentences) took well over a week to translate.
