@@ -1,3 +1,5 @@
-[[Runing T2T Teachers]]
+# Current
+- [[What's Running Where?]]
 
-[[What's Running Where?]]
+# Obsolete
+- [[Runing T2T Teachers]]
